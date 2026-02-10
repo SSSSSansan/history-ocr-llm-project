@@ -1,0 +1,13 @@
+python>=3.9
+
+numpy
+pandas
+torch
+transformers
+datasets
+openai
+pytesseract
+Pillow
+opencv-python
+tqdm
+jupyter
